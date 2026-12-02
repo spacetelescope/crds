@@ -36,14 +36,14 @@ META.SUBARRAY.NAME          H   C   O   SUB128,\
                                         SUB320,SUB320A335R,SUB320A430R,SUB320ALWB,SUB320B335R,SUB320B430R,SUB320BLWB,\
                                         SUB32TA_DHS,SUB32TATS,SUB32TATSGRISM,\
                                         SUB400P,SUB400X256ALWB,\
-                                        SUB41S1_2-SPECTRA,\
+                                        SUB41STRIPE1_DHS,SUB41S1_2-SPECTRA,\
                                         SUB640,SUB640A210R,SUB640ASWB,SUB640B210R,SUB640BSWB,\
                                         SUB64FP1A,SUB64FP1B,SUB64FP6A,SUB64P,\
                                         SUB8FP1A,SUB8FP1B,SUB8FP6A, \
-                                        SUB82S2_4-SPECTRA,\
+                                        SUB82STRIPE2_DHS,SUB82S2_4-SPECTRA,\
                                         SUB96DHSPILA,SUB96DHSPILB,\
-                                        SUB164S4_8-SPECTRA,\
-                                        SUB260S4_8-SPECTRA,\
+                                        SUB164STRIPE4_DHS,SUB164S4_8-SPECTRA,\
+                                        SUB260STRIPE4_DHS,SUB260S4_8-SPECTRA,\
                                         SUBFSA210R,SUBFSA335R,SUBFSA430R,SUBFSALWB,SUBFSASWB,\
                                         SUBGRISM128,SUBGRISM256,SUBGRISM64,\
                                         \
