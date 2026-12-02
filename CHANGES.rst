@@ -1,3 +1,13 @@
+14.0.8 (2026-12-02)
+===================
+
+JWST
+----
+
+- Updated several subarray names. (`#1264
+  <https://github.com/spacetelescope/crds/issues/1264>`_)
+
+
 14.0.7 (2026-11-20)
 ===================
 
