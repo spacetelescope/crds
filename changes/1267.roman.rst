@@ -1,0 +1,1 @@
+add missing exception to s3 import error
