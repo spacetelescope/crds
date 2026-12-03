@@ -724,8 +724,9 @@ def _get_s3_uri_content(s3_uri, **kwargs):
     try:
         import boto3
     except ImportError:
-        raise exceptions.CRDSRemoteError("boto3 is required to read S3 URIs\n",
-                                         "Try `pip install crds[aws]` to install AWS S3 dependencies.")
+        raise exceptions.CrdsAWSError(
+            "boto3 is required to read S3 URIs\n",
+            "Try `pip install crds[aws]` to install AWS S3 dependencies.")
     bucket_name, key = s3_uri.replace("s3://", "").split("/", 1)
     s3 = boto3.resource("s3")
     if bucket_name == "stpubdata":
