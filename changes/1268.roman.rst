@@ -1,1 +1,0 @@
-Add some apertures that will be used as "detector" for distortion.

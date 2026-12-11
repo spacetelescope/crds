@@ -1,3 +1,13 @@
+14.1.2 (2026-12-11)
+===================
+
+ROMAN
+-----
+
+- Add some apertures that will be used as "detector" for distortion. (`#1268
+  <https://github.com/spacetelescope/crds/issues/1268>`_)
+
+
 14.1.1 (2026-12-03)
 ===================
 
