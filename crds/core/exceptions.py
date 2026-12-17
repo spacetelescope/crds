@@ -19,6 +19,10 @@ class StatusChannelNotFoundError(ServiceError):
 class OwningProcessAbortedError(ServiceError):
     """An abort request was recieved on the specified channel."""
 
+class CrdsAWSError(ServiceError):
+    """An error occurred while interacting with AWS services."""
+
+
 # -------------------------------------------------------------------------------------------
 
 class CrdsConfigError(CrdsError):
